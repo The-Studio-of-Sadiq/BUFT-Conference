@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amr-garment-dispatch"
+version = "1.0.0"
+description = "Discrete-event simulator, calibrated random-forest shortage predictor, and evaluation suite for AMR material replenishment in high-mix garment sewing lines."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "scipy>=1.12",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+amr-vv = "vv:main"
+amr-train = "ml_train:main"
+amr-ml-strat = "ml_strat:main"
+amr-eval = "run_eval:main"
+amr-stats = "stats2:main"
+amr-figs = "run_all:build_figures_only"
+amr-run-all = "run_all:main"
+
+[tool.setuptools]
+py-modules = [
+    "config",
+    "sim",
+    "ml_train",
+    "ml_strat",
+    "run_eval",
+    "stats2",
+    "vv",
+    "fig_static",
+    "fig_pipeline",
+    "fig_results",
+    "run_all",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,34 @@
+{
+  "all_passed": true,
+  "conservation_check": {
+    "n_runs": 90,
+    "violations": 0
+  },
+  "null_policy_check": {
+    "n_runs": 30,
+    "max_abs_diff_pieces": 0
+  },
+  "unlimited_fleet_check": {
+    "n_runs": 30,
+    "n_amrs": 50,
+    "mean_starvation_min_per_station_h": 0.007878745744868503,
+    "max_starvation_min_per_station_h": 0.10029341636302623
+  },
+  "utilization_check": {
+    "low": {
+      "analytical_pct": 41.268132716049394,
+      "simulated_pct": 41.27550982629139,
+      "abs_diff_pp": 0.0073771102419968315
+    },
+    "medium": {
+      "analytical_pct": 55.56423611111111,
+      "simulated_pct": 55.32034347741853,
+      "abs_diff_pp": 0.24389263369257463
+    },
+    "high": {
+      "analytical_pct": 51.15335648148148,
+      "simulated_pct": 51.2385572676848,
+      "abs_diff_pp": 0.08520078620331617
+    }
+  }
+}

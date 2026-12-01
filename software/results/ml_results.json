@@ -1,0 +1,26 @@
+{
+  "n_train_shifts": 108,
+  "n_calib_shifts": 54,
+  "total_train_calib_shifts": 162,
+  "n_train_states": 190340,
+  "n_calib_states": 94356,
+  "train_prevalence": 0.2965272669959021,
+  "calib_prevalence": 0.2999385306710755,
+  "feature_importances": {
+    "inv": 0.12567260794261909,
+    "obs_ct": 0.005948405910819555,
+    "cv_obs": 0.0027148041377442257,
+    "style0": 0.0003329799212928856,
+    "style1": 0.0005266545865928808,
+    "style2": 0.001258294092650164,
+    "style3": 0.00035867156387178647,
+    "style4": 0.0007348011266707162,
+    "n_idle": 0.009865450838178913,
+    "eta_nom": 0.017756796657903556,
+    "pending": 0.0012691302346996966,
+    "trip_ratio": 0.0072837563049925145,
+    "tts_obs": 0.29297806516766095,
+    "slack": 0.5332995815143031
+  },
+  "model_bundle_path": "E:\\Research\\Project E\\software\\models\\rf_bundle.joblib"
+}
